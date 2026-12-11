@@ -1,0 +1,5 @@
+require("dotenv").config()
+const express = require("express")
+const {connectDB, sequelize} = require("./src/config/db")
+const app = express()
+connectDB()
